@@ -1,0 +1,12 @@
+services: 
+  frontend: 
+    build: 
+      context: ./walkman-app
+    ports:
+      - "3000:3000"
+  backend: 
+    build:
+      context: ./walkman-backend
+    ports:
+      - "3001:3001"
+      
